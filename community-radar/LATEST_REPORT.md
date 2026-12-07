@@ -1,8 +1,8 @@
-# AI Community Radar - 2026-12-04
+# AI Community Radar - 2026-12-07
 
-> Generated: 2026-12-04T11:28:49.377Z
+> Generated: 2026-12-07T04:07:12.251Z
 > Timezone: Asia/Taipei
-> Active cutoff: updated since 2026-12-02; archived GitHub repos excluded; max stale age 2 days.
+> Active cutoff: updated since 2026-12-05; archived GitHub repos excluded; max stale age 2 days.
 
 ## 今日摘要
 
@@ -17,9 +17,9 @@
 
 | # | Repo | Stars | Forks | Language | Updated |
 | --- | --- | ---: | ---: | --- | --- |
-| 1 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 268,215 | 61,111 | Python | 2026-12-04T11:22:41Z |
-| 2 | [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) | 201,684 | 77,310 | C++ | 2026-12-04T11:24:02Z |
-| 3 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 216,639 | 11,607 | TypeScript | 2026-12-04T11:28:07Z |
+| 1 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 268,801 | 61,289 | Python | 2026-12-07T03:54:46Z |
+| 2 | [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) | 201,452 | 77,324 | C++ | 2026-12-07T04:04:23Z |
+| 3 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 217,644 | 11,659 | TypeScript | 2026-12-06T23:37:49Z |
 
 ### 1. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
 
@@ -77,7 +77,7 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | 指標 | 值 |
 | --- | --- |
 | Registry sample | 800 servers |
-| Active baseline since | 2026-12-02 |
+| Active baseline since | 2026-12-05 |
 | GitHub stale cutoff | 2 days |
 
 ### 可能還沒上官方 MCP Registry 的候選
@@ -112,7 +112,17 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
 | Repo | [https://github.com/kubb-labs/kubb](https://github.com/kubb-labs/kubb) |
 
-#### 4. [@supabase/mcp-utils](https://www.npmjs.com/package/@supabase/mcp-utils)
+#### 4. [@capybara-hq/plugin-connector-mcp](https://www.npmjs.com/package/@capybara-hq/plugin-connector-mcp)
+
+| 欄位 | 內容 |
+| --- | --- |
+| 類型 | npm-package |
+| 說明 | MCP connector (connector@1): tools and resources of remote MCP servers over Streamable HTTP |
+| 為什麼值得看 | npm 上已有人釋出 MCP server / tool 相關 package，但在本次官方 MCP Registry 取樣中沒有命中，可確認是否適合整理、補文件或提交 registry。 |
+| 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
+| Repo | [https://github.com/capybara-hq/plugins](https://github.com/capybara-hq/plugins) |
+
+#### 5. [@supabase/mcp-utils](https://www.npmjs.com/package/@supabase/mcp-utils)
 
 | 欄位 | 內容 |
 | --- | --- |
@@ -122,31 +132,21 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
 | Repo | [https://github.com/supabase/mcp](https://github.com/supabase/mcp) |
 
-#### 5. [@payloadcms/plugin-mcp](https://www.npmjs.com/package/@payloadcms/plugin-mcp)
-
-| 欄位 | 內容 |
-| --- | --- |
-| 類型 | npm-package |
-| 說明 | MCP (Model Context Protocol) capabilities with Payload |
-| 為什麼值得看 | npm 上已有人釋出 MCP server / tool 相關 package，但在本次官方 MCP Registry 取樣中沒有命中，可確認是否適合整理、補文件或提交 registry。 |
-| 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
-| Repo | [https://github.com/payloadcms/payload](https://github.com/payloadcms/payload) |
-
-#### 6. [stoa-platform/stoa](https://github.com/stoa-platform/stoa)
+#### 6. [mosn-agent/mosn-solana-mcp](https://github.com/mosn-agent/mosn-solana-mcp)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | github-repo |
-| 說明 | Open-source API and Model Context Protocol (MCP) gateway for AI agents, with access control, credential brokering, and audit logging. |
+| 說明 | MOSN: Solana token rug checks, real-time new pools, fresh alpha, labeled memecoin dataset & safe swaps for AI agents (remote MCP + x402 pay-per-call) |
 | 為什麼值得看 | GitHub 上近 2 天仍有更新、且不是 archived 的 MCP 相關 repo，但在本次官方 MCP Registry 取樣中沒有命中。 |
 | 下一步 | 先跑通 server、檢查工具 schema 描述，再幫作者補 registry submission 或整理成可安裝 npm package。 |
 
-#### 7. [sephiroth74/lokyr](https://github.com/sephiroth74/lokyr)
+#### 7. [ByKite/slipsentry-mcp](https://github.com/ByKite/slipsentry-mcp)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | github-repo |
-| 說明 | A terminal emulator for macOS whose every feature is a plugin |
+| 說明 | Deterministic pre-sign trade firewall MCP server for autonomous Solana AI agents powered by CoinGecko On-Chain API, Solana RPC, and Jupiter Swap v1 |
 | 為什麼值得看 | GitHub 上近 2 天仍有更新、且不是 archived 的 MCP 相關 repo，但在本次官方 MCP Registry 取樣中沒有命中。 |
 | 下一步 | 先跑通 server、檢查工具 schema 描述，再幫作者補 registry submission 或整理成可安裝 npm package。 |
 

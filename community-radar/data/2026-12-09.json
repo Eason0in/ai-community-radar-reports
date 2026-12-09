@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T07:34:11.023Z",
+  "timeZone": "Asia/Taipei",
+  "summary": "今日收錄 3 個 GitHub AI 專案與 5 個可嘗試方向。",
+  "githubProjects": [
+    {
+      "name": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "stars": 319756,
+      "language": "JavaScript",
+      "activityAt": "2026-12-07T20:54:38Z",
+      "reason": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "what": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "problem": "降低建置 AI agent、工具調用、任務規劃或多步驟自動化的成本。",
+      "contribution": "可先做 read-only MCP companion 或文件搜尋工具，若 repo 沒有官方 MCP integration，這會是低風險且有社群價值的切入點。",
+      "tier": "primary",
+      "tierLabel": "7 日內新建或重大更新"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "stars": 269450,
+      "language": "Python",
+      "activityAt": "2026-12-09T07:31:51Z",
+      "reason": "The agent that grows with you.",
+      "what": "The agent that grows with you.",
+      "problem": "降低建置 AI agent、工具調用、任務規劃或多步驟自動化的成本。",
+      "contribution": "可先做 read-only MCP companion 或文件搜尋工具，若 repo 沒有官方 MCP integration，這會是低風險且有社群價值的切入點。",
+      "tier": "primary",
+      "tierLabel": "7 日內新建或重大更新"
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "stars": 218485,
+      "language": "TypeScript",
+      "activityAt": "2026-12-09T06:53:59Z",
+      "reason": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "what": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "problem": "降低建置 AI agent、工具調用、任務規劃或多步驟自動化的成本。",
+      "contribution": "可先做 read-only MCP companion 或文件搜尋工具，若 repo 沒有官方 MCP integration，這會是低風險且有社群價值的切入點。",
+      "tier": "primary",
+      "tierLabel": "7 日內新建或重大更新"
+    }
+  ],
+  "actions": [
+    "挑一個專案先讀 README 與最近 release，再決定是否試用。",
+    "把有價值的發現記錄成可驗證的工作流，而不是只收藏連結。"
+  ],
+  "sourceUrl": "https://github.com/Eason0in/ai-community-radar-reports"
+}

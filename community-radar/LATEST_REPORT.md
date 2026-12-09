@@ -1,8 +1,8 @@
-# AI Community Radar - 2026-12-08
+# AI Community Radar - 2026-12-09
 
-> Generated: 2026-12-08T08:04:53.227Z
+> Generated: 2026-12-09T07:34:11.023Z
 > Timezone: Asia/Taipei
-> Active cutoff: updated since 2026-12-06; archived GitHub repos excluded; max stale age 2 days.
+> Active cutoff: updated since 2026-12-07; archived GitHub repos excluded; max stale age 2 days.
 
 ## 今日摘要
 
@@ -17,9 +17,9 @@
 
 | # | Repo | Stars | Forks | Language | Updated |
 | --- | --- | ---: | ---: | --- | --- |
-| 1 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 318,807 | 46,684 | JavaScript | 2026-12-07T20:54:38Z |
-| 2 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 269,116 | 61,395 | Python | 2026-12-08T08:02:41Z |
-| 3 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 218,108 | 11,556 | TypeScript | 2026-12-08T06:41:34Z |
+| 1 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 319,756 | 46,831 | JavaScript | 2026-12-07T20:54:38Z |
+| 2 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 269,450 | 61,486 | Python | 2026-12-09T07:31:51Z |
+| 3 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 218,485 | 11,536 | TypeScript | 2026-12-09T06:53:59Z |
 
 ### 1. [affaan-m/ECC](https://github.com/affaan-m/ECC)
 
@@ -77,7 +77,7 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | 指標 | 值 |
 | --- | --- |
 | Registry sample | 800 servers |
-| Active baseline since | 2026-12-06 |
+| Active baseline since | 2026-12-07 |
 | GitHub stale cutoff | 2 days |
 
 ### 可能還沒上官方 MCP Registry 的候選
@@ -122,40 +122,40 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
 | Repo | [https://github.com/supabase/mcp](https://github.com/supabase/mcp) |
 
-#### 5. [@kubb/mcp](https://www.npmjs.com/package/@kubb/mcp)
+#### 5. [@payloadcms/plugin-mcp](https://www.npmjs.com/package/@payloadcms/plugin-mcp)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | npm-package |
-| 說明 | MCP server for Kubb. Exposes code generation as a tool over the Model Context Protocol so AI assistants like Claude, Cursor, and other MCP-compatible clients can generate TypeScript types, clients, and more. |
+| 說明 | MCP (Model Context Protocol) capabilities with Payload |
 | 為什麼值得看 | npm 上已有人釋出 MCP server / tool 相關 package，但在本次官方 MCP Registry 取樣中沒有命中，可確認是否適合整理、補文件或提交 registry。 |
 | 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
-| Repo | [https://github.com/kubb-labs/kubb](https://github.com/kubb-labs/kubb) |
+| Repo | [https://github.com/payloadcms/payload](https://github.com/payloadcms/payload) |
 
-#### 6. [zou172866/Antigravity-agy-dart](https://github.com/zou172866/Antigravity-agy-dart)
+#### 6. [omarelmenoufy/pricemend-examples](https://github.com/omarelmenoufy/pricemend-examples)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | github-repo |
-| 說明 | Google Antigravity plugin that improves cache hits, keeps cache warm automatically, protects context quota, shows live context usage, rescues crashed sessions, and saves tokens. |
+| 說明 | Return Policies API, MCP server, and Agentic Commerce (UCP) examples for AI agents and developers |
 | 為什麼值得看 | GitHub 上近 2 天仍有更新、且不是 archived 的 MCP 相關 repo，但在本次官方 MCP Registry 取樣中沒有命中。 |
 | 下一步 | 先跑通 server、檢查工具 schema 描述，再幫作者補 registry submission 或整理成可安裝 npm package。 |
 
-#### 7. [bbabi0901/pr-preflight](https://github.com/bbabi0901/pr-preflight)
+#### 7. [siroccomask/studynearme-mcp](https://github.com/siroccomask/studynearme-mcp)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | github-repo |
-| 說明 | Check your PR against the repo's contribution rules, merged-PR conventions and issue state before you open it. MCP server + CLI for AI coding agents. |
+| 說明 | MCP server for Study Near Me — find laptop-friendly independent U.S. coffee shops graded A+ to F for Wi-Fi, outlets, seating, and evening hours. |
 | 為什麼值得看 | GitHub 上近 2 天仍有更新、且不是 archived 的 MCP 相關 repo，但在本次官方 MCP Registry 取樣中沒有命中。 |
 | 下一步 | 先跑通 server、檢查工具 schema 描述，再幫作者補 registry submission 或整理成可安裝 npm package。 |
 
-#### 8. [VitexSoftware/mcprack](https://github.com/VitexSoftware/mcprack)
+#### 8. [dhruvil-codes/airgap](https://github.com/dhruvil-codes/airgap)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | github-repo |
-| 說明 | Self-hosted MCP server catalog with credential management via Vaultwarden and per-user config generation. |
+| 說明 | Open-source MCP server for Claude Code and Cursor: runs installs, builds, and tests in disposable cloud microVMs (GMI AgentBox, E2B, or local Docker) with prompt-injection scanning, supply-chain audits, honeytokens, and secret scrubbing. |
 | 為什麼值得看 | GitHub 上近 2 天仍有更新、且不是 archived 的 MCP 相關 repo，但在本次官方 MCP Registry 取樣中沒有命中。 |
 | 下一步 | 先跑通 server、檢查工具 schema 描述，再幫作者補 registry submission 或整理成可安裝 npm package。 |
 

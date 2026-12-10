@@ -1,8 +1,8 @@
-# AI Community Radar - 2026-12-09
+# AI Community Radar - 2026-12-10
 
-> Generated: 2026-12-09T07:34:11.023Z
+> Generated: 2026-12-10T11:10:45.928Z
 > Timezone: Asia/Taipei
-> Active cutoff: updated since 2026-12-07; archived GitHub repos excluded; max stale age 2 days.
+> Active cutoff: updated since 2026-12-08; archived GitHub repos excluded; max stale age 2 days.
 
 ## 今日摘要
 
@@ -17,9 +17,9 @@
 
 | # | Repo | Stars | Forks | Language | Updated |
 | --- | --- | ---: | ---: | --- | --- |
-| 1 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 319,756 | 46,831 | JavaScript | 2026-12-07T20:54:38Z |
-| 2 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 269,450 | 61,486 | Python | 2026-12-09T07:31:51Z |
-| 3 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 218,485 | 11,536 | TypeScript | 2026-12-09T06:53:59Z |
+| 1 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 320,541 | 46,951 | JavaScript | 2026-12-10T04:25:46Z |
+| 2 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 269,841 | 61,618 | Python | 2026-12-10T10:46:38Z |
+| 3 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 218,822 | 11,541 | TypeScript | 2026-12-10T09:07:51Z |
 
 ### 1. [affaan-m/ECC](https://github.com/affaan-m/ECC)
 
@@ -77,7 +77,7 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | 指標 | 值 |
 | --- | --- |
 | Registry sample | 800 servers |
-| Active baseline since | 2026-12-07 |
+| Active baseline since | 2026-12-08 |
 | GitHub stale cutoff | 2 days |
 
 ### 可能還沒上官方 MCP Registry 的候選
@@ -102,7 +102,17 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
 | Repo | [https://github.com/CopilotKit/CopilotKit](https://github.com/CopilotKit/CopilotKit) |
 
-#### 3. [@capybara-hq/plugin-connector-mcp](https://www.npmjs.com/package/@capybara-hq/plugin-connector-mcp)
+#### 3. [@kubb/mcp](https://www.npmjs.com/package/@kubb/mcp)
+
+| 欄位 | 內容 |
+| --- | --- |
+| 類型 | npm-package |
+| 說明 | MCP server for Kubb. Exposes code generation as a tool over the Model Context Protocol so AI assistants like Claude, Cursor, and other MCP-compatible clients can generate TypeScript types, clients, and more. |
+| 為什麼值得看 | npm 上已有人釋出 MCP server / tool 相關 package，但在本次官方 MCP Registry 取樣中沒有命中，可確認是否適合整理、補文件或提交 registry。 |
+| 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
+| Repo | [https://github.com/kubb-labs/kubb](https://github.com/kubb-labs/kubb) |
+
+#### 4. [@capybara-hq/plugin-connector-mcp](https://www.npmjs.com/package/@capybara-hq/plugin-connector-mcp)
 
 | 欄位 | 內容 |
 | --- | --- |
@@ -112,7 +122,7 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
 | Repo | [https://github.com/capybara-hq/plugins](https://github.com/capybara-hq/plugins) |
 
-#### 4. [@supabase/mcp-utils](https://www.npmjs.com/package/@supabase/mcp-utils)
+#### 5. [@supabase/mcp-utils](https://www.npmjs.com/package/@supabase/mcp-utils)
 
 | 欄位 | 內容 |
 | --- | --- |
@@ -122,40 +132,30 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
 | Repo | [https://github.com/supabase/mcp](https://github.com/supabase/mcp) |
 
-#### 5. [@payloadcms/plugin-mcp](https://www.npmjs.com/package/@payloadcms/plugin-mcp)
-
-| 欄位 | 內容 |
-| --- | --- |
-| 類型 | npm-package |
-| 說明 | MCP (Model Context Protocol) capabilities with Payload |
-| 為什麼值得看 | npm 上已有人釋出 MCP server / tool 相關 package，但在本次官方 MCP Registry 取樣中沒有命中，可確認是否適合整理、補文件或提交 registry。 |
-| 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
-| Repo | [https://github.com/payloadcms/payload](https://github.com/payloadcms/payload) |
-
-#### 6. [omarelmenoufy/pricemend-examples](https://github.com/omarelmenoufy/pricemend-examples)
+#### 6. [zjianchun/zeroclip-mcp](https://github.com/zjianchun/zeroclip-mcp)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | github-repo |
-| 說明 | Return Policies API, MCP server, and Agentic Commerce (UCP) examples for AI agents and developers |
+| 說明 | Model Context Protocol (MCP) server proxy for ZeroClip AI video clipping, captions, and vertical Shorts rendering |
 | 為什麼值得看 | GitHub 上近 2 天仍有更新、且不是 archived 的 MCP 相關 repo，但在本次官方 MCP Registry 取樣中沒有命中。 |
 | 下一步 | 先跑通 server、檢查工具 schema 描述，再幫作者補 registry submission 或整理成可安裝 npm package。 |
 
-#### 7. [siroccomask/studynearme-mcp](https://github.com/siroccomask/studynearme-mcp)
+#### 7. [santoshshinde2012/ai-consumption-plane](https://github.com/santoshshinde2012/ai-consumption-plane)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | github-repo |
-| 說明 | MCP server for Study Near Me — find laptop-friendly independent U.S. coffee shops graded A+ to F for Wi-Fi, outlets, seating, and evening hours. |
+| 說明 | The AI Consumption Plane on Databricks |
 | 為什麼值得看 | GitHub 上近 2 天仍有更新、且不是 archived 的 MCP 相關 repo，但在本次官方 MCP Registry 取樣中沒有命中。 |
 | 下一步 | 先跑通 server、檢查工具 schema 描述，再幫作者補 registry submission 或整理成可安裝 npm package。 |
 
-#### 8. [dhruvil-codes/airgap](https://github.com/dhruvil-codes/airgap)
+#### 8. [CheatEngineNet/CheatEngine.Mcp](https://github.com/CheatEngineNet/CheatEngine.Mcp)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | github-repo |
-| 說明 | Open-source MCP server for Claude Code and Cursor: runs installs, builds, and tests in disposable cloud microVMs (GMI AgentBox, E2B, or local Docker) with prompt-injection scanning, supply-chain audits, honeytokens, and secret scrubbing. |
+| 說明 | Automate Cheat Engine using MCP protocol for use with AI! |
 | 為什麼值得看 | GitHub 上近 2 天仍有更新、且不是 archived 的 MCP 相關 repo，但在本次官方 MCP Registry 取樣中沒有命中。 |
 | 下一步 | 先跑通 server、檢查工具 schema 描述，再幫作者補 registry submission 或整理成可安裝 npm package。 |
 

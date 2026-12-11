@@ -1,8 +1,8 @@
-# AI Community Radar - 2026-12-10
+# AI Community Radar - 2026-12-11
 
-> Generated: 2026-12-10T11:10:45.928Z
+> Generated: 2026-12-11T11:57:56.749Z
 > Timezone: Asia/Taipei
-> Active cutoff: updated since 2026-12-08; archived GitHub repos excluded; max stale age 2 days.
+> Active cutoff: updated since 2026-12-09; archived GitHub repos excluded; max stale age 2 days.
 
 ## 今日摘要
 
@@ -17,9 +17,9 @@
 
 | # | Repo | Stars | Forks | Language | Updated |
 | --- | --- | ---: | ---: | --- | --- |
-| 1 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 320,541 | 46,951 | JavaScript | 2026-12-10T04:25:46Z |
-| 2 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 269,841 | 61,618 | Python | 2026-12-10T10:46:38Z |
-| 3 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 218,822 | 11,541 | TypeScript | 2026-12-10T09:07:51Z |
+| 1 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 321,101 | 47,032 | JavaScript | 2026-12-10T04:25:46Z |
+| 2 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 270,549 | 61,809 | Python | 2026-12-11T11:57:47Z |
+| 3 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 219,252 | 11,556 | TypeScript | 2026-12-11T09:22:27Z |
 
 ### 1. [affaan-m/ECC](https://github.com/affaan-m/ECC)
 
@@ -77,7 +77,7 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | 指標 | 值 |
 | --- | --- |
 | Registry sample | 800 servers |
-| Active baseline since | 2026-12-08 |
+| Active baseline since | 2026-12-09 |
 | GitHub stale cutoff | 2 days |
 
 ### 可能還沒上官方 MCP Registry 的候選
@@ -132,30 +132,30 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
 | Repo | [https://github.com/supabase/mcp](https://github.com/supabase/mcp) |
 
-#### 6. [zjianchun/zeroclip-mcp](https://github.com/zjianchun/zeroclip-mcp)
+#### 6. [vitorecomp/sei-mcp](https://github.com/vitorecomp/sei-mcp)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | github-repo |
-| 說明 | Model Context Protocol (MCP) server proxy for ZeroClip AI video clipping, captions, and vertical Shorts rendering |
+| 說明 | MCP server in Python that exposes SEI (Sistema Eletronico de Informacoes) SOAP web services as tools |
 | 為什麼值得看 | GitHub 上近 2 天仍有更新、且不是 archived 的 MCP 相關 repo，但在本次官方 MCP Registry 取樣中沒有命中。 |
 | 下一步 | 先跑通 server、檢查工具 schema 描述，再幫作者補 registry submission 或整理成可安裝 npm package。 |
 
-#### 7. [santoshshinde2012/ai-consumption-plane](https://github.com/santoshshinde2012/ai-consumption-plane)
+#### 7. [imagine-art/skills](https://github.com/imagine-art/skills)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | github-repo |
-| 說明 | The AI Consumption Plane on Databricks |
+| 說明 | Claude Code, Claude, Codex and Cursor plugin + skills for AI image, video, voiceover and SFX generation via the ImagineArt MCP. |
 | 為什麼值得看 | GitHub 上近 2 天仍有更新、且不是 archived 的 MCP 相關 repo，但在本次官方 MCP Registry 取樣中沒有命中。 |
 | 下一步 | 先跑通 server、檢查工具 schema 描述，再幫作者補 registry submission 或整理成可安裝 npm package。 |
 
-#### 8. [CheatEngineNet/CheatEngine.Mcp](https://github.com/CheatEngineNet/CheatEngine.Mcp)
+#### 8. [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | github-repo |
-| 說明 | Automate Cheat Engine using MCP protocol for use with AI! |
+| 說明 | Free proxy list, verified around the clock: HTTP, HTTPS, SOCKS4 and SOCKS5 proxies with country, anonymity, latency and uptime on every row, updated several times a day. Live list, proxy checker, keyless API and MCP server at hproxy.com. |
 | 為什麼值得看 | GitHub 上近 2 天仍有更新、且不是 archived 的 MCP 相關 repo，但在本次官方 MCP Registry 取樣中沒有命中。 |
 | 下一步 | 先跑通 server、檢查工具 schema 描述，再幫作者補 registry submission 或整理成可安裝 npm package。 |
 

@@ -1,8 +1,8 @@
-# AI Community Radar - 2026-12-11
+# AI Community Radar - 2026-12-14
 
-> Generated: 2026-12-11T11:57:56.749Z
+> Generated: 2026-12-14T10:35:59.345Z
 > Timezone: Asia/Taipei
-> Active cutoff: updated since 2026-12-09; archived GitHub repos excluded; max stale age 2 days.
+> Active cutoff: updated since 2026-12-12; archived GitHub repos excluded; max stale age 2 days.
 
 ## 今日摘要
 
@@ -17,9 +17,9 @@
 
 | # | Repo | Stars | Forks | Language | Updated |
 | --- | --- | ---: | ---: | --- | --- |
-| 1 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 321,101 | 47,032 | JavaScript | 2026-12-10T04:25:46Z |
-| 2 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 270,549 | 61,809 | Python | 2026-12-11T11:57:47Z |
-| 3 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 219,252 | 11,556 | TypeScript | 2026-12-11T09:22:27Z |
+| 1 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 322,637 | 47,214 | JavaScript | 2026-12-14T04:56:25Z |
+| 2 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 271,954 | 62,508 | Python | 2026-12-14T10:35:58Z |
+| 3 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 220,208 | 11,609 | TypeScript | 2026-12-14T06:48:13Z |
 
 ### 1. [affaan-m/ECC](https://github.com/affaan-m/ECC)
 
@@ -77,7 +77,7 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | 指標 | 值 |
 | --- | --- |
 | Registry sample | 800 servers |
-| Active baseline since | 2026-12-09 |
+| Active baseline since | 2026-12-12 |
 | GitHub stale cutoff | 2 days |
 
 ### 可能還沒上官方 MCP Registry 的候選
@@ -102,17 +102,7 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
 | Repo | [https://github.com/CopilotKit/CopilotKit](https://github.com/CopilotKit/CopilotKit) |
 
-#### 3. [@kubb/mcp](https://www.npmjs.com/package/@kubb/mcp)
-
-| 欄位 | 內容 |
-| --- | --- |
-| 類型 | npm-package |
-| 說明 | MCP server for Kubb. Exposes code generation as a tool over the Model Context Protocol so AI assistants like Claude, Cursor, and other MCP-compatible clients can generate TypeScript types, clients, and more. |
-| 為什麼值得看 | npm 上已有人釋出 MCP server / tool 相關 package，但在本次官方 MCP Registry 取樣中沒有命中，可確認是否適合整理、補文件或提交 registry。 |
-| 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
-| Repo | [https://github.com/kubb-labs/kubb](https://github.com/kubb-labs/kubb) |
-
-#### 4. [@capybara-hq/plugin-connector-mcp](https://www.npmjs.com/package/@capybara-hq/plugin-connector-mcp)
+#### 3. [@capybara-hq/plugin-connector-mcp](https://www.npmjs.com/package/@capybara-hq/plugin-connector-mcp)
 
 | 欄位 | 內容 |
 | --- | --- |
@@ -121,6 +111,16 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | 為什麼值得看 | npm 上已有人釋出 MCP server / tool 相關 package，但在本次官方 MCP Registry 取樣中沒有命中，可確認是否適合整理、補文件或提交 registry。 |
 | 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
 | Repo | [https://github.com/capybara-hq/plugins](https://github.com/capybara-hq/plugins) |
+
+#### 4. [@kubb/mcp](https://www.npmjs.com/package/@kubb/mcp)
+
+| 欄位 | 內容 |
+| --- | --- |
+| 類型 | npm-package |
+| 說明 | MCP server for Kubb. Exposes code generation as a tool over the Model Context Protocol so AI assistants like Claude, Cursor, and other MCP-compatible clients can generate TypeScript types, clients, and more. |
+| 為什麼值得看 | npm 上已有人釋出 MCP server / tool 相關 package，但在本次官方 MCP Registry 取樣中沒有命中，可確認是否適合整理、補文件或提交 registry。 |
+| 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
+| Repo | [https://github.com/kubb-labs/kubb](https://github.com/kubb-labs/kubb) |
 
 #### 5. [@supabase/mcp-utils](https://www.npmjs.com/package/@supabase/mcp-utils)
 
@@ -132,21 +132,21 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
 | Repo | [https://github.com/supabase/mcp](https://github.com/supabase/mcp) |
 
-#### 6. [vitorecomp/sei-mcp](https://github.com/vitorecomp/sei-mcp)
+#### 6. [sabtain05/stdioshield](https://github.com/sabtain05/stdioshield)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | github-repo |
-| 說明 | MCP server in Python that exposes SEI (Sistema Eletronico de Informacoes) SOAP web services as tools |
+| 說明 | stdout firewall for MCP servers |
 | 為什麼值得看 | GitHub 上近 2 天仍有更新、且不是 archived 的 MCP 相關 repo，但在本次官方 MCP Registry 取樣中沒有命中。 |
 | 下一步 | 先跑通 server、檢查工具 schema 描述，再幫作者補 registry submission 或整理成可安裝 npm package。 |
 
-#### 7. [imagine-art/skills](https://github.com/imagine-art/skills)
+#### 7. [go-silex/unkill-forge](https://github.com/go-silex/unkill-forge)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | github-repo |
-| 說明 | Claude Code, Claude, Codex and Cursor plugin + skills for AI image, video, voiceover and SFX generation via the ImagineArt MCP. |
+| 說明 | Self-hosted workspace for HTML reports, slide decks and sites. Publish via MCP, review with your team and keep one URL across revisions. Built on Cloudflare Workers. |
 | 為什麼值得看 | GitHub 上近 2 天仍有更新、且不是 archived 的 MCP 相關 repo，但在本次官方 MCP Registry 取樣中沒有命中。 |
 | 下一步 | 先跑通 server、檢查工具 schema 描述，再幫作者補 registry submission 或整理成可安裝 npm package。 |
 

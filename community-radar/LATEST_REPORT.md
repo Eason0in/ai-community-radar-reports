@@ -1,8 +1,8 @@
 # AI Community Radar - 2026-12-16
 
-> Generated: 2026-12-15T16:35:56.707Z
+> Generated: 2026-12-16T10:07:59.161Z
 > Timezone: Asia/Taipei
-> Active cutoff: updated since 2026-12-13; archived GitHub repos excluded; max stale age 2 days.
+> Active cutoff: updated since 2026-12-14; archived GitHub repos excluded; max stale age 2 days.
 
 ## 今日摘要
 
@@ -17,9 +17,9 @@
 
 | # | Repo | Stars | Forks | Language | Updated |
 | --- | --- | ---: | ---: | --- | --- |
-| 1 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 323,288 | 47,282 | JavaScript | 2026-12-15T13:35:58Z |
-| 2 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 272,780 | 62,525 | Python | 2026-12-15T16:34:55Z |
-| 3 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 220,643 | 11,627 | TypeScript | 2026-12-15T16:31:05Z |
+| 1 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 323,695 | 47,341 | JavaScript | 2026-12-16T02:51:03Z |
+| 2 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 273,312 | 62,638 | Python | 2026-12-16T10:04:41Z |
+| 3 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 220,899 | 11,636 | TypeScript | 2026-12-16T07:11:35Z |
 
 ### 1. [affaan-m/ECC](https://github.com/affaan-m/ECC)
 
@@ -77,7 +77,7 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | 指標 | 值 |
 | --- | --- |
 | Registry sample | 800 servers |
-| Active baseline since | 2026-12-13 |
+| Active baseline since | 2026-12-14 |
 | GitHub stale cutoff | 2 days |
 
 ### 可能還沒上官方 MCP Registry 的候選
@@ -112,7 +112,17 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
 | Repo | [https://github.com/capybara-hq/plugins](https://github.com/capybara-hq/plugins) |
 
-#### 4. [@kubb/mcp](https://www.npmjs.com/package/@kubb/mcp)
+#### 4. [@payloadcms/plugin-mcp](https://www.npmjs.com/package/@payloadcms/plugin-mcp)
+
+| 欄位 | 內容 |
+| --- | --- |
+| 類型 | npm-package |
+| 說明 | MCP (Model Context Protocol) capabilities with Payload |
+| 為什麼值得看 | npm 上已有人釋出 MCP server / tool 相關 package，但在本次官方 MCP Registry 取樣中沒有命中，可確認是否適合整理、補文件或提交 registry。 |
+| 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
+| Repo | [https://github.com/payloadcms/payload](https://github.com/payloadcms/payload) |
+
+#### 5. [@kubb/mcp](https://www.npmjs.com/package/@kubb/mcp)
 
 | 欄位 | 內容 |
 | --- | --- |
@@ -122,40 +132,30 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
 | Repo | [https://github.com/kubb-labs/kubb](https://github.com/kubb-labs/kubb) |
 
-#### 5. [@supabase/mcp-utils](https://www.npmjs.com/package/@supabase/mcp-utils)
-
-| 欄位 | 內容 |
-| --- | --- |
-| 類型 | npm-package |
-| 說明 | MCP utilities |
-| 為什麼值得看 | npm 上已有人釋出 MCP server / tool 相關 package，但在本次官方 MCP Registry 取樣中沒有命中，可確認是否適合整理、補文件或提交 registry。 |
-| 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
-| Repo | [https://github.com/supabase/mcp](https://github.com/supabase/mcp) |
-
-#### 6. [TwelveTake-Studios/reaper-mcp](https://github.com/TwelveTake-Studios/reaper-mcp)
+#### 6. [sazmco/.github](https://github.com/sazmco/.github)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | github-repo |
-| 說明 | Model Context Protocol server that enables AI assistants to control REAPER for mixing, mastering, MIDI composition and music production. |
+| 說明 | SazM organization profile and public overview |
 | 為什麼值得看 | GitHub 上近 2 天仍有更新、且不是 archived 的 MCP 相關 repo，但在本次官方 MCP Registry 取樣中沒有命中。 |
 | 下一步 | 先跑通 server、檢查工具 schema 描述，再幫作者補 registry submission 或整理成可安裝 npm package。 |
 
-#### 7. [moses0100/MCP-SERVER-APP](https://github.com/moses0100/MCP-SERVER-APP)
+#### 7. [zeropartcad/zeropart-free](https://github.com/zeropartcad/zeropart-free)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | github-repo |
-| 說明 | 06 |
+| 說明 | ZeroPart Free — AI-Native Parametric B-Rep CAD (Official Installers, Examples & Prompt Library) |
 | 為什麼值得看 | GitHub 上近 2 天仍有更新、且不是 archived 的 MCP 相關 repo，但在本次官方 MCP Registry 取樣中沒有命中。 |
 | 下一步 | 先跑通 server、檢查工具 schema 描述，再幫作者補 registry submission 或整理成可安裝 npm package。 |
 
-#### 8. [ssaav5-ai-labs/homelab-agents](https://github.com/ssaav5-ai-labs/homelab-agents)
+#### 8. [arpe-io/arpeio-mcp](https://github.com/arpe-io/arpeio-mcp)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | github-repo |
-| 說明 | AI SRE agents for Kubernetes: Hermes, CrewAI crews over MCP, guarded auto-remediation and scored chaos game days |
+| 說明 | MCP server for arpe.io CLI tools |
 | 為什麼值得看 | GitHub 上近 2 天仍有更新、且不是 archived 的 MCP 相關 repo，但在本次官方 MCP Registry 取樣中沒有命中。 |
 | 下一步 | 先跑通 server、檢查工具 schema 描述，再幫作者補 registry submission 或整理成可安裝 npm package。 |
 

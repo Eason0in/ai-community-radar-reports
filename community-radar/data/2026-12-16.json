@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-16",
-  "generatedAt": "2026-12-15T16:35:56.707Z",
+  "generatedAt": "2026-12-16T10:07:59.161Z",
   "timeZone": "Asia/Taipei",
   "summary": "今日收錄 3 個 GitHub AI 專案與 5 個可嘗試方向。",
   "githubProjects": [
     {
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 323288,
+      "stars": 323695,
       "language": "JavaScript",
-      "activityAt": "2026-12-15T13:35:58Z",
+      "activityAt": "2026-12-16T02:51:03Z",
       "reason": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "what": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "problem": "降低建置 AI agent、工具調用、任務規劃或多步驟自動化的成本。",
@@ -21,9 +21,9 @@
     {
       "name": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 272780,
+      "stars": 273312,
       "language": "Python",
-      "activityAt": "2026-12-15T16:34:55Z",
+      "activityAt": "2026-12-16T10:04:41Z",
       "reason": "The agent that grows with you.",
       "what": "The agent that grows with you.",
       "problem": "降低建置 AI agent、工具調用、任務規劃或多步驟自動化的成本。",
@@ -34,9 +34,9 @@
     {
       "name": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
-      "stars": 220643,
+      "stars": 220899,
       "language": "TypeScript",
-      "activityAt": "2026-12-15T16:31:05Z",
+      "activityAt": "2026-12-16T07:11:35Z",
       "reason": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "what": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "problem": "降低建置 AI agent、工具調用、任務規劃或多步驟自動化的成本。",

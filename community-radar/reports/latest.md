@@ -1,8 +1,8 @@
-# AI Community Radar - 2026-12-18
+# AI Community Radar - 2026-12-21
 
-> Generated: 2026-12-18T02:00:58.105Z
+> Generated: 2026-12-21T01:56:07.486Z
 > Timezone: Asia/Taipei
-> Active cutoff: updated since 2026-12-16; archived GitHub repos excluded; max stale age 2 days.
+> Active cutoff: updated since 2026-12-19; archived GitHub repos excluded; max stale age 2 days.
 
 ## 今日摘要
 
@@ -17,9 +17,9 @@
 
 | # | Repo | Stars | Forks | Language | Updated |
 | --- | --- | ---: | ---: | --- | --- |
-| 1 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 324,394 | 47,427 | JavaScript | 2026-12-17T16:35:03Z |
-| 2 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 273,950 | 62,560 | Python | 2026-12-18T01:57:38Z |
-| 3 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 221,434 | 11,645 | TypeScript | 2026-12-17T21:55:43Z |
+| 1 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 325,800 | 47,618 | JavaScript | 2026-12-20T15:03:28Z |
+| 2 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 274,902 | 62,842 | Python | 2026-12-21T01:55:52Z |
+| 3 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 222,379 | 11,699 | TypeScript | 2026-12-20T21:05:26Z |
 
 ### 1. [affaan-m/ECC](https://github.com/affaan-m/ECC)
 
@@ -77,7 +77,7 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | 指標 | 值 |
 | --- | --- |
 | Registry sample | 800 servers |
-| Active baseline since | 2026-12-16 |
+| Active baseline since | 2026-12-19 |
 | GitHub stale cutoff | 2 days |
 
 ### 可能還沒上官方 MCP Registry 的候選
@@ -102,17 +102,7 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
 | Repo | [https://github.com/CopilotKit/CopilotKit](https://github.com/CopilotKit/CopilotKit) |
 
-#### 3. [@kubb/mcp](https://www.npmjs.com/package/@kubb/mcp)
-
-| 欄位 | 內容 |
-| --- | --- |
-| 類型 | npm-package |
-| 說明 | MCP server for Kubb. Exposes code generation as a tool over the Model Context Protocol so AI assistants like Claude, Cursor, and other MCP-compatible clients can generate TypeScript types, clients, and more. |
-| 為什麼值得看 | npm 上已有人釋出 MCP server / tool 相關 package，但在本次官方 MCP Registry 取樣中沒有命中，可確認是否適合整理、補文件或提交 registry。 |
-| 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
-| Repo | [https://github.com/kubb-labs/kubb](https://github.com/kubb-labs/kubb) |
-
-#### 4. [@capybara-hq/plugin-connector-mcp](https://www.npmjs.com/package/@capybara-hq/plugin-connector-mcp)
+#### 3. [@capybara-hq/plugin-connector-mcp](https://www.npmjs.com/package/@capybara-hq/plugin-connector-mcp)
 
 | 欄位 | 內容 |
 | --- | --- |
@@ -122,40 +112,50 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
 | Repo | [https://github.com/capybara-hq/plugins](https://github.com/capybara-hq/plugins) |
 
-#### 5. [@supabase/mcp-utils](https://www.npmjs.com/package/@supabase/mcp-utils)
+#### 4. [@kubb/mcp](https://www.npmjs.com/package/@kubb/mcp)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | npm-package |
-| 說明 | MCP utilities |
+| 說明 | MCP server for Kubb. Exposes code generation as a tool over the Model Context Protocol so AI assistants like Claude, Cursor, and other MCP-compatible clients can generate TypeScript types, clients, and more. |
 | 為什麼值得看 | npm 上已有人釋出 MCP server / tool 相關 package，但在本次官方 MCP Registry 取樣中沒有命中，可確認是否適合整理、補文件或提交 registry。 |
 | 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
-| Repo | [https://github.com/supabase/mcp](https://github.com/supabase/mcp) |
+| Repo | [https://github.com/kubb-labs/kubb](https://github.com/kubb-labs/kubb) |
 
-#### 6. [molecule-dev/mlcl](https://github.com/molecule-dev/mlcl)
+#### 5. [@utcp/mcp](https://www.npmjs.com/package/@utcp/mcp)
+
+| 欄位 | 內容 |
+| --- | --- |
+| 類型 | npm-package |
+| 說明 | Model Context Protocol integration for UTCP |
+| 為什麼值得看 | npm 上已有人釋出 MCP server / tool 相關 package，但在本次官方 MCP Registry 取樣中沒有命中，可確認是否適合整理、補文件或提交 registry。 |
+| 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
+| Repo | [https://github.com/universal-tool-calling-protocol/typescript-utcp](https://github.com/universal-tool-calling-protocol/typescript-utcp) |
+
+#### 6. [glyphh-ai/rrotor](https://github.com/glyphh-ai/rrotor)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | github-repo |
-| 說明 | Open-source CLI and MCP server for Molecule.dev. Find, add, wire, and swap composable packages across 12 backends, 13 frontends, and desktop from your terminal or any coding agent. |
+| 說明 | rrotor: a local runtime that deploys programs by commit, runs each call in a sandbox, and answers over REST and MCP. |
 | 為什麼值得看 | GitHub 上近 2 天仍有更新、且不是 archived 的 MCP 相關 repo，但在本次官方 MCP Registry 取樣中沒有命中。 |
 | 下一步 | 先跑通 server、檢查工具 schema 描述，再幫作者補 registry submission 或整理成可安裝 npm package。 |
 
-#### 7. [whiteknightonhorse/APIbase](https://github.com/whiteknightonhorse/APIbase)
+#### 7. [landjunge/KirOS](https://github.com/landjunge/KirOS)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | github-repo |
-| 說明 | One MCP + REST endpoint to APIbase's live tool catalog (counts: https://apibase.pro/llms.txt), plus Integrator: an MCP storefront for any shop, paid by AI agents straight to the merchant wallet. No signup, no subscription, no API key to start — pay per call in USDC (x402 on Base or MPP on Tempo). |
+| 說明 | Standalone CLI and session host for AI agent teams, with visible terminals and stable session IDs. Part of the KiraBridge Family. |
 | 為什麼值得看 | GitHub 上近 2 天仍有更新、且不是 archived 的 MCP 相關 repo，但在本次官方 MCP Registry 取樣中沒有命中。 |
 | 下一步 | 先跑通 server、檢查工具 schema 描述，再幫作者補 registry submission 或整理成可安裝 npm package。 |
 
-#### 8. [vishalbg02/AppWeft](https://github.com/vishalbg02/AppWeft)
+#### 8. [qjwyhdd1234/GameCraft](https://github.com/qjwyhdd1234/GameCraft)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | github-repo |
-| 說明 | Local MCP server for Claude Code and Codex. Share a review thread, choose model and effort per request, and save reports or images. macOS and Windows, desktop and CLI. No extra API key. |
+| 說明 | Cross-platform AI 3D game-dev director console for Roblox Studio, Blender 5.2 & Forma — live 3D viewport stream, MobileSAM grounding, voiceprint-gated Gemini Live voice, 51 adaptive skills. |
 | 為什麼值得看 | GitHub 上近 2 天仍有更新、且不是 archived 的 MCP 相關 repo，但在本次官方 MCP Registry 取樣中沒有命中。 |
 | 下一步 | 先跑通 server、檢查工具 schema 描述，再幫作者補 registry submission 或整理成可安裝 npm package。 |
 

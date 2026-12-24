@@ -1,8 +1,8 @@
-# AI Community Radar - 2026-12-23
+# AI Community Radar - 2026-12-24
 
-> Generated: 2026-12-23T03:13:05.079Z
+> Generated: 2026-12-24T03:05:36.763Z
 > Timezone: Asia/Taipei
-> Active cutoff: updated since 2026-12-21; archived GitHub repos excluded; max stale age 2 days.
+> Active cutoff: updated since 2026-12-22; archived GitHub repos excluded; max stale age 2 days.
 
 ## 今日摘要
 
@@ -17,9 +17,9 @@
 
 | # | Repo | Stars | Forks | Language | Updated |
 | --- | --- | ---: | ---: | --- | --- |
-| 1 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 326,942 | 47,714 | JavaScript | 2026-12-22T11:17:20Z |
-| 2 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 275,535 | 63,052 | Python | 2026-12-23T03:10:07Z |
-| 3 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 223,159 | 11,636 | TypeScript | 2026-12-22T20:56:33Z |
+| 1 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 327,527 | 47,780 | JavaScript | 2026-12-23T12:51:01Z |
+| 2 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 275,778 | 63,197 | Python | 2026-12-24T03:01:43Z |
+| 3 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 223,495 | 11,653 | TypeScript | 2026-12-23T17:08:24Z |
 
 ### 1. [affaan-m/ECC](https://github.com/affaan-m/ECC)
 
@@ -77,7 +77,7 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | 指標 | 值 |
 | --- | --- |
 | Registry sample | 800 servers |
-| Active baseline since | 2026-12-21 |
+| Active baseline since | 2026-12-22 |
 | GitHub stale cutoff | 2 days |
 
 ### 可能還沒上官方 MCP Registry 的候選
@@ -122,40 +122,40 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
 | Repo | [https://github.com/universal-tool-calling-protocol/typescript-utcp](https://github.com/universal-tool-calling-protocol/typescript-utcp) |
 
-#### 5. [@supabase/mcp-utils](https://www.npmjs.com/package/@supabase/mcp-utils)
+#### 5. [@kubb/mcp](https://www.npmjs.com/package/@kubb/mcp)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | npm-package |
-| 說明 | MCP utilities |
+| 說明 | MCP server for Kubb. Exposes code generation as a tool over the Model Context Protocol so AI assistants like Claude, Cursor, and other MCP-compatible clients can generate TypeScript types, clients, and more. |
 | 為什麼值得看 | npm 上已有人釋出 MCP server / tool 相關 package，但在本次官方 MCP Registry 取樣中沒有命中，可確認是否適合整理、補文件或提交 registry。 |
 | 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
-| Repo | [https://github.com/supabase/mcp](https://github.com/supabase/mcp) |
+| Repo | [https://github.com/kubb-labs/kubb](https://github.com/kubb-labs/kubb) |
 
-#### 6. [mihb123/kyuc](https://github.com/mihb123/kyuc)
+#### 6. [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | github-repo |
-| 說明 | Lưu và tìm lại lịch sử chat, quyết định của mọi agent trên máy |
+| 說明 | Free proxy list, verified around the clock: HTTP, HTTPS, SOCKS4 and SOCKS5 proxies with country, anonymity, latency and uptime on every row, updated several times a day. Live list, proxy checker, keyless API and MCP server at hproxy.com. |
 | 為什麼值得看 | GitHub 上近 2 天仍有更新、且不是 archived 的 MCP 相關 repo，但在本次官方 MCP Registry 取樣中沒有命中。 |
 | 下一步 | 先跑通 server、檢查工具 schema 描述，再幫作者補 registry submission 或整理成可安裝 npm package。 |
 
-#### 7. [bergvictor/apify-ai-search-geo-llms-txt-readiness-auditor](https://github.com/bergvictor/apify-ai-search-geo-llms-txt-readiness-auditor)
+#### 7. [yazelin/mycelium](https://github.com/yazelin/mycelium)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | github-repo |
-| 說明 | Zero-proxy AI Search (GEO) & llms.txt auditor checking 10 AI bots in robots.txt, sitemap.xml & Schema.org for n8n, MCP & AI agents ($5/1k PPE) |
+| 說明 | 給 AI agent 的人事物關聯記憶（MCP／CLI，資料留在本機），附長篇小說設定管理 skill 與捲動敘事效果庫。零依賴、免 build。 |
 | 為什麼值得看 | GitHub 上近 2 天仍有更新、且不是 archived 的 MCP 相關 repo，但在本次官方 MCP Registry 取樣中沒有命中。 |
 | 下一步 | 先跑通 server、檢查工具 schema 描述，再幫作者補 registry submission 或整理成可安裝 npm package。 |
 
-#### 8. [subashmokshya/signalview-mcp](https://github.com/subashmokshya/signalview-mcp)
+#### 8. [kongweiguang/Ja](https://github.com/kongweiguang/Ja)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | github-repo |
-| 說明 | MCP server for Signalview: signed Hyperliquid perp trading-signal calls with a verifiable live track record. Read-only, no API key. |
+| 說明 | Minimal, pure Java 21 backend AI Agent runtime inspired by Pi — durable tool ledgers, tree sessions, unified HITL suspension, structured output, MCP, Skills, Docker sandbox, Spring Boot & Solon starters \| 极简纯 Java 21 后端 Agent 运行时 |
 | 為什麼值得看 | GitHub 上近 2 天仍有更新、且不是 archived 的 MCP 相關 repo，但在本次官方 MCP Registry 取樣中沒有命中。 |
 | 下一步 | 先跑通 server、檢查工具 schema 描述，再幫作者補 registry submission 或整理成可安裝 npm package。 |
 

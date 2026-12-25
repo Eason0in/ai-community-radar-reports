@@ -1,8 +1,8 @@
-# AI Community Radar - 2026-12-24
+# AI Community Radar - 2026-12-25
 
-> Generated: 2026-12-24T03:05:36.763Z
+> Generated: 2026-12-25T02:56:55.534Z
 > Timezone: Asia/Taipei
-> Active cutoff: updated since 2026-12-22; archived GitHub repos excluded; max stale age 2 days.
+> Active cutoff: updated since 2026-12-23; archived GitHub repos excluded; max stale age 2 days.
 
 ## 今日摘要
 
@@ -17,9 +17,9 @@
 
 | # | Repo | Stars | Forks | Language | Updated |
 | --- | --- | ---: | ---: | --- | --- |
-| 1 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 327,527 | 47,780 | JavaScript | 2026-12-23T12:51:01Z |
-| 2 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 275,778 | 63,197 | Python | 2026-12-24T03:01:43Z |
-| 3 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 223,495 | 11,653 | TypeScript | 2026-12-23T17:08:24Z |
+| 1 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 328,210 | 47,853 | JavaScript | 2026-12-23T12:51:01Z |
+| 2 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 276,006 | 63,303 | Python | 2026-12-25T02:55:58Z |
+| 3 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 223,771 | 11,672 | TypeScript | 2026-12-25T01:17:01Z |
 
 ### 1. [affaan-m/ECC](https://github.com/affaan-m/ECC)
 
@@ -77,7 +77,7 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | 指標 | 值 |
 | --- | --- |
 | Registry sample | 800 servers |
-| Active baseline since | 2026-12-22 |
+| Active baseline since | 2026-12-23 |
 | GitHub stale cutoff | 2 days |
 
 ### 可能還沒上官方 MCP Registry 的候選
@@ -112,17 +112,7 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
 | Repo | [https://github.com/capybara-hq/plugins](https://github.com/capybara-hq/plugins) |
 
-#### 4. [@utcp/mcp](https://www.npmjs.com/package/@utcp/mcp)
-
-| 欄位 | 內容 |
-| --- | --- |
-| 類型 | npm-package |
-| 說明 | Model Context Protocol integration for UTCP |
-| 為什麼值得看 | npm 上已有人釋出 MCP server / tool 相關 package，但在本次官方 MCP Registry 取樣中沒有命中，可確認是否適合整理、補文件或提交 registry。 |
-| 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
-| Repo | [https://github.com/universal-tool-calling-protocol/typescript-utcp](https://github.com/universal-tool-calling-protocol/typescript-utcp) |
-
-#### 5. [@kubb/mcp](https://www.npmjs.com/package/@kubb/mcp)
+#### 4. [@kubb/mcp](https://www.npmjs.com/package/@kubb/mcp)
 
 | 欄位 | 內容 |
 | --- | --- |
@@ -132,30 +122,40 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
 | Repo | [https://github.com/kubb-labs/kubb](https://github.com/kubb-labs/kubb) |
 
-#### 6. [hproxy-com/free-proxy-list](https://github.com/hproxy-com/free-proxy-list)
+#### 5. [@utcp/mcp](https://www.npmjs.com/package/@utcp/mcp)
+
+| 欄位 | 內容 |
+| --- | --- |
+| 類型 | npm-package |
+| 說明 | Model Context Protocol integration for UTCP |
+| 為什麼值得看 | npm 上已有人釋出 MCP server / tool 相關 package，但在本次官方 MCP Registry 取樣中沒有命中，可確認是否適合整理、補文件或提交 registry。 |
+| 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
+| Repo | [https://github.com/universal-tool-calling-protocol/typescript-utcp](https://github.com/universal-tool-calling-protocol/typescript-utcp) |
+
+#### 6. [biTQ-m/awesome-antigravity-plugins](https://github.com/biTQ-m/awesome-antigravity-plugins)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | github-repo |
-| 說明 | Free proxy list, verified around the clock: HTTP, HTTPS, SOCKS4 and SOCKS5 proxies with country, anonymity, latency and uptime on every row, updated several times a day. Live list, proxy checker, keyless API and MCP server at hproxy.com. |
+| 說明 | 🌟 Curated list of awesome Google Antigravity plugins, UI Sidecars, Desktop HUDs, CLI statuslines, MCP bundles, Skills & Marketplace extensions (English / 中文) |
 | 為什麼值得看 | GitHub 上近 2 天仍有更新、且不是 archived 的 MCP 相關 repo，但在本次官方 MCP Registry 取樣中沒有命中。 |
 | 下一步 | 先跑通 server、檢查工具 schema 描述，再幫作者補 registry submission 或整理成可安裝 npm package。 |
 
-#### 7. [yazelin/mycelium](https://github.com/yazelin/mycelium)
+#### 7. [SunnyCapt/tuta.mcp](https://github.com/SunnyCapt/tuta.mcp)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | github-repo |
-| 說明 | 給 AI agent 的人事物關聯記憶（MCP／CLI，資料留在本機），附長篇小說設定管理 skill 與捲動敘事效果庫。零依賴、免 build。 |
+| 說明 | Security-first MCP server for Tuta Mail: lets AI assistants read, search and draft encrypted email. No sending, no permanent delete. Unofficial. |
 | 為什麼值得看 | GitHub 上近 2 天仍有更新、且不是 archived 的 MCP 相關 repo，但在本次官方 MCP Registry 取樣中沒有命中。 |
 | 下一步 | 先跑通 server、檢查工具 schema 描述，再幫作者補 registry submission 或整理成可安裝 npm package。 |
 
-#### 8. [kongweiguang/Ja](https://github.com/kongweiguang/Ja)
+#### 8. [dongyoun/hyperseven-office-mcp](https://github.com/dongyoun/hyperseven-office-mcp)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | github-repo |
-| 說明 | Minimal, pure Java 21 backend AI Agent runtime inspired by Pi — durable tool ledgers, tree sessions, unified HITL suspension, structured output, MCP, Skills, Docker sandbox, Spring Boot & Solon starters \| 极简纯 Java 21 后端 Agent 运行时 |
+| 說明 | Let an AI agent edit Word, Excel, PowerPoint and Korean HWP/HWPX files in place: MCP server, skill and plugin (macOS, Windows) · 한글·워드·엑셀 양식을 AI로 채우기 |
 | 為什麼值得看 | GitHub 上近 2 天仍有更新、且不是 archived 的 MCP 相關 repo，但在本次官方 MCP Registry 取樣中沒有命中。 |
 | 下一步 | 先跑通 server、檢查工具 schema 描述，再幫作者補 registry submission 或整理成可安裝 npm package。 |
 

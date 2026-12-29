@@ -1,8 +1,8 @@
-# AI Community Radar - 2026-12-28
+# AI Community Radar - 2026-12-29
 
-> Generated: 2026-12-28T02:44:15.713Z
+> Generated: 2026-12-29T04:36:14.682Z
 > Timezone: Asia/Taipei
-> Active cutoff: updated since 2026-12-26; archived GitHub repos excluded; max stale age 2 days.
+> Active cutoff: updated since 2026-12-27; archived GitHub repos excluded; max stale age 2 days.
 
 ## 今日摘要
 
@@ -17,11 +17,28 @@
 
 | # | Repo | Stars | Forks | Language | Updated |
 | --- | --- | ---: | ---: | --- | --- |
-| 1 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 276,719 | 63,594 | Python | 2026-12-28T02:44:01Z |
-| 2 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 224,641 | 11,725 | TypeScript | 2026-12-28T00:51:17Z |
-| 3 | [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) | 200,382 | 76,816 | C++ | 2026-12-28T02:37:44Z |
+| 1 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 331,181 | 48,205 | JavaScript | 2026-12-29T00:17:44Z |
+| 2 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 277,031 | 63,732 | Python | 2026-12-29T04:35:52Z |
+| 3 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 225,105 | 11,746 | TypeScript | 2026-12-28T21:09:56Z |
 
-### 1. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+### 1. [affaan-m/ECC](https://github.com/affaan-m/ECC)
+
+**可以做什麼**
+
+The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+
+**解決什麼問題**
+
+降低建置 AI agent、工具調用、任務規劃或多步驟自動化的成本。
+
+**可貢獻切角**
+
+可先做 read-only MCP companion 或文件搜尋工具，若 repo 沒有官方 MCP integration，這會是低風險且有社群價值的切入點。
+
+**Topics**: `ai-agents`, `anthropic`, `claude`, `claude-code`, `developer-tools`, `llm`, `mcp`, `productivity`
+**Glama 交叉查詢**: https://glama.ai/mcp/servers?q=ECC
+
+### 2. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
 
 **可以做什麼**
 
@@ -38,7 +55,7 @@ The agent that grows with you.
 **Topics**: `ai`, `ai-agent`, `ai-agents`, `anthropic`, `chatgpt`, `claude`, `claude-code`, `codex`
 **Glama 交叉查詢**: https://glama.ai/mcp/servers?q=hermes-agent
 
-### 2. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
+### 3. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
 
 **可以做什麼**
 
@@ -55,29 +72,12 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 **Topics**: `ai`, `ai-agents`, `ai-crawler`, `ai-scraping`, `ai-search`, `crawler`, `data-extraction`, `html-to-markdown`
 **Glama 交叉查詢**: https://glama.ai/mcp/servers?q=firecrawl
 
-### 3. [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow)
-
-**可以做什麼**
-
-An Open Source Machine Learning Framework for Everyone.
-
-**解決什麼問題**
-
-解決 AI 應用開發中重複整合、理解成本高或從 prototype 到可用工具落差大的問題。
-
-**可貢獻切角**
-
-可先做 read-only MCP companion 或文件搜尋工具，若 repo 沒有官方 MCP integration，這會是低風險且有社群價值的切入點。
-
-**Topics**: `deep-learning`, `deep-neural-networks`, `distributed`, `machine-learning`, `ml`, `neural-network`, `python`, `tensorflow`
-**Glama 交叉查詢**: https://glama.ai/mcp/servers?q=tensorflow
-
 ## MCP / Tool 社群機會
 
 | 指標 | 值 |
 | --- | --- |
 | Registry sample | 800 servers |
-| Active baseline since | 2026-12-26 |
+| Active baseline since | 2026-12-27 |
 | GitHub stale cutoff | 2 days |
 
 ### 可能還沒上官方 MCP Registry 的候選
@@ -112,17 +112,7 @@ An Open Source Machine Learning Framework for Everyone.
 | 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
 | Repo | [https://github.com/capybara-hq/plugins](https://github.com/capybara-hq/plugins) |
 
-#### 4. [@kubb/mcp](https://www.npmjs.com/package/@kubb/mcp)
-
-| 欄位 | 內容 |
-| --- | --- |
-| 類型 | npm-package |
-| 說明 | MCP server for Kubb. Exposes code generation as a tool over the Model Context Protocol so AI assistants like Claude, Cursor, and other MCP-compatible clients can generate TypeScript types, clients, and more. |
-| 為什麼值得看 | npm 上已有人釋出 MCP server / tool 相關 package，但在本次官方 MCP Registry 取樣中沒有命中，可確認是否適合整理、補文件或提交 registry。 |
-| 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
-| Repo | [https://github.com/kubb-labs/kubb](https://github.com/kubb-labs/kubb) |
-
-#### 5. [@supabase/mcp-utils](https://www.npmjs.com/package/@supabase/mcp-utils)
+#### 4. [@supabase/mcp-utils](https://www.npmjs.com/package/@supabase/mcp-utils)
 
 | 欄位 | 內容 |
 | --- | --- |
@@ -132,36 +122,60 @@ An Open Source Machine Learning Framework for Everyone.
 | 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
 | Repo | [https://github.com/supabase/mcp](https://github.com/supabase/mcp) |
 
-#### 6. [yanstd888/bloodwall](https://github.com/yanstd888/bloodwall)
+#### 5. [@kubb/mcp](https://www.npmjs.com/package/@kubb/mcp)
+
+| 欄位 | 內容 |
+| --- | --- |
+| 類型 | npm-package |
+| 說明 | MCP server for Kubb. Exposes code generation as a tool over the Model Context Protocol so AI assistants like Claude, Cursor, and other MCP-compatible clients can generate TypeScript types, clients, and more. |
+| 為什麼值得看 | npm 上已有人釋出 MCP server / tool 相關 package，但在本次官方 MCP Registry 取樣中沒有命中，可確認是否適合整理、補文件或提交 registry。 |
+| 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
+| Repo | [https://github.com/kubb-labs/kubb](https://github.com/kubb-labs/kubb) |
+
+#### 6. [epitaxylabs/epitaxy-sdk](https://github.com/epitaxylabs/epitaxy-sdk)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | github-repo |
-| 說明 | The firewall between your coding agent and the model. Secret redaction, credential guard, MCP scan, cost guard — one local Blood binary, no telemetry. |
+| 說明 | Client SDKs (Python, TypeScript), MCP setup and test-plan format for epitaxy.dev: real hardware tests for AI-written firmware |
 | 為什麼值得看 | GitHub 上近 2 天仍有更新、且不是 archived 的 MCP 相關 repo，但在本次官方 MCP Registry 取樣中沒有命中。 |
 | 下一步 | 先跑通 server、檢查工具 schema 描述，再幫作者補 registry submission 或整理成可安裝 npm package。 |
 
-#### 7. [loosephoto/tokyo-transit-mcp](https://github.com/loosephoto/tokyo-transit-mcp)
+#### 7. [rajeshrajput97/enterprise-mcp-tool-server](https://github.com/rajeshrajput97/enterprise-mcp-tool-server)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | github-repo |
-| 說明 | Cross-searches trains, buses, ferries & bike shares in Tokyo. Delivers AI transit advice based on real-time weather/status in EN/JA/ZH 🤖☔ |
+| 說明 | Reference enterprise MCP tool server: JSON-RPC tools/list and tools/call with scope-based RBAC, tenant isolation, schema validation, rate limits, approval-gated write tools, and a hash-chained PII-redacted audit log. Runs offline. |
 | 為什麼值得看 | GitHub 上近 2 天仍有更新、且不是 archived 的 MCP 相關 repo，但在本次官方 MCP Registry 取樣中沒有命中。 |
 | 下一步 | 先跑通 server、檢查工具 schema 描述，再幫作者補 registry submission 或整理成可安裝 npm package。 |
 
-#### 8. [margetrp-hub/AI-Design-System](https://github.com/margetrp-hub/AI-Design-System)
+#### 8. [rohanjaain/finline](https://github.com/rohanjaain/finline)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | github-repo |
-| 說明 | Reusable Vue & React component library, visual languages, motion, and zero-dependency native MCP server & design skill for Grok, Claude Code, Codex, and Gemini. |
+| 說明 | Open-source, privacy-first personal finance on Cloudflare Workers + D1 with SimpleFIN sync, budgets, subscription radar, roommate splits, Spend Wrapped, mobile PWA, and a strictly read-only MCP server. |
 | 為什麼值得看 | GitHub 上近 2 天仍有更新、且不是 archived 的 MCP 相關 repo，但在本次官方 MCP Registry 取樣中沒有命中。 |
 | 下一步 | 先跑通 server、檢查工具 schema 描述，再幫作者補 registry submission 或整理成可安裝 npm package。 |
 
 ### 建議可以實作的工具
 
-#### 1. [NousResearch/hermes-agent MCP companion](https://github.com/NousResearch/hermes-agent)
+#### 1. [affaan-m/ECC MCP companion](https://github.com/affaan-m/ECC)
+
+**可以做什麼**
+
+為 affaan-m/ECC 做一個 MCP companion，讓 agent 可以查詢專案能力、範例、設定檔、常見錯誤與 release note。
+
+**為什麼有人會用**
+
+熱門 AI repo 通常文件量大、設定組合多；MCP 化後可直接服務 Cursor、Claude Code、Codex、ChatGPT 等 agent 工作流。
+
+**MVP**
+
+先做 read-only tools：search_docs、list_examples、explain_config、troubleshoot_error；穩定後再補 scaffold 或 patch 類工具。
+
+#### 2. [NousResearch/hermes-agent MCP companion](https://github.com/NousResearch/hermes-agent)
 
 **可以做什麼**
 
@@ -175,25 +189,11 @@ An Open Source Machine Learning Framework for Everyone.
 
 先做 read-only tools：search_docs、list_examples、explain_config、troubleshoot_error；穩定後再補 scaffold 或 patch 類工具。
 
-#### 2. [firecrawl/firecrawl MCP companion](https://github.com/firecrawl/firecrawl)
+#### 3. [firecrawl/firecrawl MCP companion](https://github.com/firecrawl/firecrawl)
 
 **可以做什麼**
 
 為 firecrawl/firecrawl 做一個 MCP companion，讓 agent 可以查詢專案能力、範例、設定檔、常見錯誤與 release note。
-
-**為什麼有人會用**
-
-熱門 AI repo 通常文件量大、設定組合多；MCP 化後可直接服務 Cursor、Claude Code、Codex、ChatGPT 等 agent 工作流。
-
-**MVP**
-
-先做 read-only tools：search_docs、list_examples、explain_config、troubleshoot_error；穩定後再補 scaffold 或 patch 類工具。
-
-#### 3. [tensorflow/tensorflow MCP companion](https://github.com/tensorflow/tensorflow)
-
-**可以做什麼**
-
-為 tensorflow/tensorflow 做一個 MCP companion，讓 agent 可以查詢專案能力、範例、設定檔、常見錯誤與 release note。
 
 **為什麼有人會用**
 

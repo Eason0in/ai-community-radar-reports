@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-29",
-  "generatedAt": "2026-12-29T04:36:14.682Z",
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T03:22:20.910Z",
   "timeZone": "Asia/Taipei",
   "summary": "今日收錄 3 個 GitHub AI 專案與 5 個可嘗試方向。",
   "githubProjects": [
     {
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 331181,
+      "stars": 331795,
       "language": "JavaScript",
       "activityAt": "2026-12-29T00:17:44Z",
       "reason": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
@@ -21,9 +21,9 @@
     {
       "name": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 277031,
+      "stars": 277596,
       "language": "Python",
-      "activityAt": "2026-12-29T04:35:52Z",
+      "activityAt": "2026-12-30T03:22:10Z",
       "reason": "The agent that grows with you.",
       "what": "The agent that grows with you.",
       "problem": "降低建置 AI agent、工具調用、任務規劃或多步驟自動化的成本。",
@@ -34,9 +34,9 @@
     {
       "name": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
-      "stars": 225105,
+      "stars": 225570,
       "language": "TypeScript",
-      "activityAt": "2026-12-28T21:09:56Z",
+      "activityAt": "2026-12-30T02:00:55Z",
       "reason": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "what": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "problem": "降低建置 AI agent、工具調用、任務規劃或多步驟自動化的成本。",

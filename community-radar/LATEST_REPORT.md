@@ -1,8 +1,8 @@
-# AI Community Radar - 2026-12-30
+# AI Community Radar - 2026-12-31
 
-> Generated: 2026-12-30T03:22:20.910Z
+> Generated: 2026-12-31T03:31:24.940Z
 > Timezone: Asia/Taipei
-> Active cutoff: updated since 2026-12-28; archived GitHub repos excluded; max stale age 2 days.
+> Active cutoff: updated since 2026-12-29; archived GitHub repos excluded; max stale age 2 days.
 
 ## 今日摘要
 
@@ -17,9 +17,9 @@
 
 | # | Repo | Stars | Forks | Language | Updated |
 | --- | --- | ---: | ---: | --- | --- |
-| 1 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 331,795 | 48,273 | JavaScript | 2026-12-29T00:17:44Z |
-| 2 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 277,596 | 63,840 | Python | 2026-12-30T03:22:10Z |
-| 3 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 225,570 | 11,771 | TypeScript | 2026-12-30T02:00:55Z |
+| 1 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 332,309 | 48,332 | JavaScript | 2026-12-30T16:17:01Z |
+| 2 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 278,305 | 63,959 | Python | 2026-12-31T03:31:13Z |
+| 3 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 226,532 | 11,810 | TypeScript | 2026-12-31T02:27:34Z |
 
 ### 1. [affaan-m/ECC](https://github.com/affaan-m/ECC)
 
@@ -77,7 +77,7 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | 指標 | 值 |
 | --- | --- |
 | Registry sample | 800 servers |
-| Active baseline since | 2026-12-28 |
+| Active baseline since | 2026-12-29 |
 | GitHub stale cutoff | 2 days |
 
 ### 可能還沒上官方 MCP Registry 的候選
@@ -112,7 +112,17 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
 | Repo | [https://github.com/capybara-hq/plugins](https://github.com/capybara-hq/plugins) |
 
-#### 4. [@utcp/mcp](https://www.npmjs.com/package/@utcp/mcp)
+#### 4. [@kubb/mcp](https://www.npmjs.com/package/@kubb/mcp)
+
+| 欄位 | 內容 |
+| --- | --- |
+| 類型 | npm-package |
+| 說明 | MCP server for Kubb. Exposes code generation as a tool over the Model Context Protocol so AI assistants like Claude, Cursor, and other MCP-compatible clients can generate TypeScript types, clients, and more. |
+| 為什麼值得看 | npm 上已有人釋出 MCP server / tool 相關 package，但在本次官方 MCP Registry 取樣中沒有命中，可確認是否適合整理、補文件或提交 registry。 |
+| 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
+| Repo | [https://github.com/kubb-labs/kubb](https://github.com/kubb-labs/kubb) |
+
+#### 5. [@utcp/mcp](https://www.npmjs.com/package/@utcp/mcp)
 
 | 欄位 | 內容 |
 | --- | --- |
@@ -122,40 +132,30 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
 | Repo | [https://github.com/universal-tool-calling-protocol/typescript-utcp](https://github.com/universal-tool-calling-protocol/typescript-utcp) |
 
-#### 5. [mcps-logger](https://www.npmjs.com/package/mcps-logger)
-
-| 欄位 | 內容 |
-| --- | --- |
-| 類型 | npm-package |
-| 說明 | console.log for your stdio MCP server |
-| 為什麼值得看 | npm 上已有人釋出 MCP server / tool 相關 package，但在本次官方 MCP Registry 取樣中沒有命中，可確認是否適合整理、補文件或提交 registry。 |
-| 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
-| Repo | [https://github.com/mlshv/mcps-logger](https://github.com/mlshv/mcps-logger) |
-
-#### 6. [mrnicholasbcarter-code/verdict-core](https://github.com/mrnicholasbcarter-code/verdict-core)
+#### 6. [tqpqpqp/sumlator-mcp](https://github.com/tqpqpqp/sumlator-mcp)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | github-repo |
-| 說明 | Python CLI and MCP control plane for coding agents. Verdict selects models using live checks, recovers failed work, requires independent review and records verifiable receipts. Working toward GitHub issue-to-PR delivery with a human merge. |
+| 說明 | Official Model Context Protocol (MCP) Server for Sumlator — 9 zero-auth read-only tools for raw HTML/Header search (2.5M+ ZSTD, 126.1M archive), reverse IP/stack lookup, audits & 17.6M rankings. |
 | 為什麼值得看 | GitHub 上近 2 天仍有更新、且不是 archived 的 MCP 相關 repo，但在本次官方 MCP Registry 取樣中沒有命中。 |
 | 下一步 | 先跑通 server、檢查工具 schema 描述，再幫作者補 registry submission 或整理成可安裝 npm package。 |
 
-#### 7. [miteshpant/trickDrill](https://github.com/miteshpant/trickDrill)
+#### 7. [starixs/StarDive](https://github.com/starixs/StarDive)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | github-repo |
-| 說明 | Find out which AI agent would give your keys away. Plants fake keys on laptops, shows which agent took one, whose it is and where it went, and drills agents with real tricks. Optional shield holds an agent back. Mac, Linux, Windows. Source-available. |
+| 說明 | Open-source OpenAI Skydive & Freefall alternative for macOS & Windows. |
 | 為什麼值得看 | GitHub 上近 2 天仍有更新、且不是 archived 的 MCP 相關 repo，但在本次官方 MCP Registry 取樣中沒有命中。 |
 | 下一步 | 先跑通 server、檢查工具 schema 描述，再幫作者補 registry submission 或整理成可安裝 npm package。 |
 
-#### 8. [bronz3beard/ai.tech-lead-stack](https://github.com/bronz3beard/ai.tech-lead-stack)
+#### 8. [Carusela/carusela-club-plugin](https://github.com/Carusela/carusela-club-plugin)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | github-repo |
-| 說明 | AI agent workflows for cross-functional teams. Tech Leads, PMs, and HR can run RTK skills via IDE or Web App. |
+| 說明 | Run your Carusela club from Claude: MCP server and eleven skills for courses, design, access, sales pages, email, migration and the AI mentor. |
 | 為什麼值得看 | GitHub 上近 2 天仍有更新、且不是 archived 的 MCP 相關 repo，但在本次官方 MCP Registry 取樣中沒有命中。 |
 | 下一步 | 先跑通 server、檢查工具 schema 描述，再幫作者補 registry submission 或整理成可安裝 npm package。 |
 

@@ -1,8 +1,8 @@
-# AI Community Radar - 2026-12-31
+# AI Community Radar - 2027-01-01
 
-> Generated: 2026-12-31T03:31:24.940Z
+> Generated: 2027-01-01T03:39:35.819Z
 > Timezone: Asia/Taipei
-> Active cutoff: updated since 2026-12-29; archived GitHub repos excluded; max stale age 2 days.
+> Active cutoff: updated since 2026-12-30; archived GitHub repos excluded; max stale age 2 days.
 
 ## 今日摘要
 
@@ -17,9 +17,9 @@
 
 | # | Repo | Stars | Forks | Language | Updated |
 | --- | --- | ---: | ---: | --- | --- |
-| 1 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 332,309 | 48,332 | JavaScript | 2026-12-30T16:17:01Z |
-| 2 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 278,305 | 63,959 | Python | 2026-12-31T03:31:13Z |
-| 3 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 226,532 | 11,810 | TypeScript | 2026-12-31T02:27:34Z |
+| 1 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 332,753 | 48,404 | JavaScript | 2026-12-31T08:57:08Z |
+| 2 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 278,598 | 64,046 | Python | 2027-01-01T03:39:00Z |
+| 3 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 227,459 | 11,860 | TypeScript | 2026-12-31T20:42:32Z |
 
 ### 1. [affaan-m/ECC](https://github.com/affaan-m/ECC)
 
@@ -77,7 +77,7 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | 指標 | 值 |
 | --- | --- |
 | Registry sample | 800 servers |
-| Active baseline since | 2026-12-29 |
+| Active baseline since | 2026-12-30 |
 | GitHub stale cutoff | 2 days |
 
 ### 可能還沒上官方 MCP Registry 的候選
@@ -122,40 +122,40 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
 | Repo | [https://github.com/kubb-labs/kubb](https://github.com/kubb-labs/kubb) |
 
-#### 5. [@utcp/mcp](https://www.npmjs.com/package/@utcp/mcp)
+#### 5. [mcps-logger](https://www.npmjs.com/package/mcps-logger)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | npm-package |
-| 說明 | Model Context Protocol integration for UTCP |
+| 說明 | console.log for your stdio MCP server |
 | 為什麼值得看 | npm 上已有人釋出 MCP server / tool 相關 package，但在本次官方 MCP Registry 取樣中沒有命中，可確認是否適合整理、補文件或提交 registry。 |
 | 下一步 | 確認 package 是否真的可用；若品質足夠，協助補 server.json、README install block、Glama/官方 registry 上架流程。 |
-| Repo | [https://github.com/universal-tool-calling-protocol/typescript-utcp](https://github.com/universal-tool-calling-protocol/typescript-utcp) |
+| Repo | [https://github.com/mlshv/mcps-logger](https://github.com/mlshv/mcps-logger) |
 
-#### 6. [tqpqpqp/sumlator-mcp](https://github.com/tqpqpqp/sumlator-mcp)
+#### 6. [zh683/thinkshift](https://github.com/zh683/thinkshift)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | github-repo |
-| 說明 | Official Model Context Protocol (MCP) Server for Sumlator — 9 zero-auth read-only tools for raw HTML/Header search (2.5M+ ZSTD, 126.1M archive), reverse IP/stack lookup, audits & 17.6M rankings. |
+| 說明 | Diverge low, converge high: shift thinking effort per agent stage for creative ideation & isolated high-reasoning review. |
 | 為什麼值得看 | GitHub 上近 2 天仍有更新、且不是 archived 的 MCP 相關 repo，但在本次官方 MCP Registry 取樣中沒有命中。 |
 | 下一步 | 先跑通 server、檢查工具 schema 描述，再幫作者補 registry submission 或整理成可安裝 npm package。 |
 
-#### 7. [starixs/StarDive](https://github.com/starixs/StarDive)
+#### 7. [Agenteca/agenteca-opencode](https://github.com/Agenteca/agenteca-opencode)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | github-repo |
-| 說明 | Open-source OpenAI Skydive & Freefall alternative for macOS & Windows. |
+| 說明 | Agenteca plugin for OpenCode |
 | 為什麼值得看 | GitHub 上近 2 天仍有更新、且不是 archived 的 MCP 相關 repo，但在本次官方 MCP Registry 取樣中沒有命中。 |
 | 下一步 | 先跑通 server、檢查工具 schema 描述，再幫作者補 registry submission 或整理成可安裝 npm package。 |
 
-#### 8. [Carusela/carusela-club-plugin](https://github.com/Carusela/carusela-club-plugin)
+#### 8. [Agenteca/agenteca-copilot](https://github.com/Agenteca/agenteca-copilot)
 
 | 欄位 | 內容 |
 | --- | --- |
 | 類型 | github-repo |
-| 說明 | Run your Carusela club from Claude: MCP server and eleven skills for courses, design, access, sales pages, email, migration and the AI mentor. |
+| 說明 | Agenteca plugin for GitHub Copilot CLI |
 | 為什麼值得看 | GitHub 上近 2 天仍有更新、且不是 archived 的 MCP 相關 repo，但在本次官方 MCP Registry 取樣中沒有命中。 |
 | 下一步 | 先跑通 server、檢查工具 schema 描述，再幫作者補 registry submission 或整理成可安裝 npm package。 |
 
